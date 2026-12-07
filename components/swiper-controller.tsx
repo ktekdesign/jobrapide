@@ -1,7 +1,7 @@
 import { memo } from 'react'
 
 import { Swiper, SwiperSlide } from 'swiper/react'
-import { Autoplay, Pagination } from 'swiper'
+import { Autoplay, Pagination } from 'swiper/modules'
 import LoaderComponent from '@components/loaders/loader'
 
 export const SwiperController = ({
